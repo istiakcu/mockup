@@ -1,0 +1,16 @@
+{
+  "benchmark_schema": "1.0",
+  "supported_in_v1": true,
+  "difficulty": "easy",
+  "surface_type": "billboard",
+  "recommended_blend": "multiply",
+  "default_shadow_strength": 0.75,
+  "default_texture_strength": 0.35,
+  "manual_quad": [
+    [0, 0],
+    [100, 0],
+    [100, 100],
+    [0, 100]
+  ],
+  "failure_expectations": []
+}

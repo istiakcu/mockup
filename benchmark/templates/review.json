@@ -1,0 +1,13 @@
+{
+  "review_schema": "1.0",
+  "reviewer": "",
+  "date": "",
+  "scores": {
+    "perspective_believability": 0,
+    "lighting_integration": 0,
+    "edge_cleanliness": 0,
+    "surface_specific_realism": 0,
+    "commercial_usability": 0
+  },
+  "notes": ""
+}
